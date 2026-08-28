@@ -1,11 +1,10 @@
+# Backend Service
 ---
 type: Service
 title: Backend Service
 description: FastAPI backend application with a health check endpoint.
 tags: [fastapi, python, backend, microservice]
 ---
-
-# Backend Service
 
 The backend service is a FastAPI application providing a RESTful API.
 

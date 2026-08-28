@@ -1,10 +1,4 @@
 # Backend Service
----
-type: Service
-title: Backend Service
-description: FastAPI backend application with a health check endpoint.
-tags: [fastapi, python, backend, microservice]
----
 
 The backend service is a FastAPI application providing a RESTful API.
 
@@ -150,3 +144,9 @@ pytest
 -   Dependencies: `backend/requirements.txt`
 -   Docker build file: `backend/Dockerfile`
 
+---
+type: Service
+title: Backend Service
+description: FastAPI backend application with a health check endpoint.
+tags: [fastapi, python, backend, microservice]
+---

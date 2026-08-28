@@ -1,10 +1,5 @@
 # Kubernetes Deployment Overview
----
-type: Kubernetes Deployment
-title: Kubernetes Deployment Overview
-description: Overview of deploying the application to Kubernetes, including backend, frontend, and ingress configurations.
-tags: [kubernetes, deployment, gcp, cloud]
----
+
 This section describes the deployment of the application to a Kubernetes cluster, focusing on the configuration files and the deployment script provided. The deployment is designed for Google Kubernetes Engine (GKE) but can be adapted for other Kubernetes environments.
 
 ## Deployment Components

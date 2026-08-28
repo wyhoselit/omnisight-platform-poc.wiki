@@ -16,7 +16,7 @@ Welcome to the comprehensive engineering documentation of the **Omnisight Platfo
 - **[Backend Service](backend-service.md)** - FastAPI backend with modular architecture, API versioning, and testing.
 - **[Frontend Application](frontend-app.md)** - Vue 3 + Vuetify frontend with Vite, TypeScript, and Pinia state management.
 - **[Observability Overview](observability.md)** - OpenTelemetry, Prometheus, Grafana, and SLO-based alerting.
-- **[RAG Pipeline](rag/overview.md)** - Detailed RAG pipeline components: ingestion, embeddings, vector stores, and retrieval.
+- **[RAG Pipeline](rag-overview.md)** - Detailed RAG pipeline components: ingestion, embeddings, vector stores, and retrieval.
 - **[Docker Orchestration](docker-orchestration.md)** - Docker Compose configuration and development environment.
 - **[Kubernetes Deployment](kubernetes/overview.md)** - GKE deployment manifests and automation scripts.
 - **[Quickstart Guide](quickstart.md)** - Getting started with the full-stack demo application.

@@ -1,9 +1,3 @@
----
-type: Documentation Index
-title: "OpenWiki"
-description: "Files and subdirectories in OpenWiki."
----
-
 # Omnisight Platform - Engineering Wiki
 
 Welcome to the comprehensive engineering documentation of the **Omnisight Platform**. This wiki demonstrates expertise in system architecture planning, API design management, quality engineering, database software engineering, AI and algorithm design, software engineering system development, system integration analysis, and system maintenance operations.
